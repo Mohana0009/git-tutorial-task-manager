@@ -24,6 +24,14 @@ function addTask(text) {
     renderTasks();
 }
 
+<<<<<<< HEAD
+=======
+function deleteTask(id) {
+    tasks = tasks.filter((task)=> task.id !== id);
+    renderTasks();
+}
+
+>>>>>>> delete-feature
 function renderTasks() {
     taskList.innerHTML = "";
 
