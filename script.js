@@ -24,6 +24,11 @@ function addTask(text) {
     renderTasks();
 }
 
+function deleteTask(id) {
+    tasks = tasks.filter((task)=> task.id !== id);
+    renderTasks();
+}
+
 function renderTasks() {
     taskList.innerHTML = "";
 
